@@ -1,0 +1,12 @@
+[project]
+name = "garmin-health-mcp"
+version = "1.0.0"
+description = "Garmin Connect 健康資料 MCP Server - 支援即時同步 + 本地 SQLite 長期追蹤"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=3.0",
+    "garminconnect>=0.3",
+]
+
+[project.scripts]
+garmin-health-mcp = "server:mcp.run"
